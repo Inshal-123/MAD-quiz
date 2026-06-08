@@ -30,8 +30,7 @@ BookMe is an Android application that allows users to book appointments with var
 ### 1. Clone and Open Project
 
 ```bash
-git clone https://github.com/MianSaadTahir/2023-CS-62/
-cd 2023-CS-62
+git clone https://github.com/Inshal-123/MAD-quiz
 ```
 
 Open the project in Android Studio.
