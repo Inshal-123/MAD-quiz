@@ -5,7 +5,6 @@ BookMe is an Android application that allows users to book appointments with var
 ## Table of Contents
 
 - [Features](#features)
-- [Screenshots](#screenshots)
 - [Technologies](#technologies)
 - [Usage](#usage)
 - [Contributing](#contributing)
@@ -20,12 +19,6 @@ BookMe is an Android application that allows users to book appointments with var
 - **Confirmation Screen**: Displays appointment details clearly.  
 - **Book New Appointment**: Option to start over with a fresh form.  
 
-## Screenshots
-
-<img src="/assets/1.jpeg" alt="Dashboard Overview" width="400px">
-<img src="/assets/2.jpeg" alt="Dashboard Overview" width="400px">
-<img src="/assets/3.jpeg" alt="Dashboard Overview" width="400px">
-<img src="/assets/4.jpeg" alt="Dashboard Overview" width="400px">
 
 ## Technologies
 
